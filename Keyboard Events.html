@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    
+    </head>
+    <body>
+        <input type="text" id="name1">
+        <p>Letters Count: <span id="info"></span></p>
+        <script>
+            document.getElementById("name1").onkeyup = function()
+            {
+                document.getElementById("info").textContent = document.getElementById("name1").value;
+            };
+
+            // document.getElementById("name1").onkeyup = function()
+            // {
+            //     document.getElementById("info").textContent = document.getElementById("name1").value.length;
+            // };
+
+        </script>
+    </body>
+</html>

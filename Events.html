@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+    
+    </head>
+    <body>
+        <button id="btn">Click Me!</button>
+        <script>
+            document.getElementById("btn").onmouseover = function()
+            {
+                alert("onmouseover");
+            }
+
+            document.getElementById("btn").onmouseout = function()
+            {
+                alert("onmouseout");
+            }
+
+            document.getElementById("btn").onclick = function()
+            {
+                alert("onclick");
+            }
+
+            document.getElementById("btn").onmousedown = function()
+            {
+                alert("onmousedown");
+            }
+
+            document.getElementById("btn").onmouseup = function()
+            {
+                alert("onmouseup");
+            }
+            function random()
+            {
+                alert("onclick");
+            }
+
+            document.getElementById("btn").addEventListener("click", random);
+
+        </script>
+    </body>
+</html>
