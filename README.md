@@ -1,6 +1,4 @@
-Absolutely. I checked your repository; it contains examples covering JavaScript events, event listeners, keyboard events, and window events. ([GitHub][1])
 
-Here is a clean, professional **README.md** you can use:
 
 # JavaScript Events
 
